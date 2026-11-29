@@ -19,9 +19,10 @@ Opensource chat app for RP(roleplaying) or Larping(live action roleplaying)
 ## Installation
 
 ```bash
-git clone https://github.com/typerGithub/rpchat.git
-cd rpchat
+git clone -b main --single-branch https://github.com/typerGithub/RPChat.git
+cd RPChat
 ```
+or you can download from releases
 
 ## Usage
 
