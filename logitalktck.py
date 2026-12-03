@@ -22,6 +22,7 @@ label2.place(x=670, y=100)
 
 def run_chat():
     imya = Imya.get()
+    window.destroy()
     system(f"python3 lelele.py --name {imya}")
 
 Imya = CTkEntry(window, width=310, height=45, corner_radius=500, border_width=0, fg_color="#E9E5FA", text_color="#6652B5", placeholder_text="☻ Имя", placeholder_text_color="#6652B5", font=("Arial", 20, "bold"))

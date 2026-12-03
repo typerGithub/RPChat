@@ -27,9 +27,9 @@ class MainWindow(CTk):
             corner_radius=0
        )
        self.chat_container.place(x=0, y=0)
-       self.message_entry = CTkEntry(self, placeholder_text='Введите уведомление:', height=40, corner_radius=500)
+       self.message_entry = CTkEntry(self, placeholder_text='Введите сообщение:', fg_color="MediumOrchid4", height=40, corner_radius=500)
        self.message_entry.place(x=0, y=0)
-       self.send_button = CTkButton(self, text='>', width=50, height=40, command=self.send_message, corner_radius=500)
+       self.send_button = CTkButton(self, text='=>', width=50, height=40, fg_color="DarkOrchid4", hover_color="DarkOrchid4", command=self.send_message, corner_radius=500)
        self.send_button.place(x=0, y=0)
 
        self.username = args.name
