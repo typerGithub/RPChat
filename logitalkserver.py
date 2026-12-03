@@ -111,7 +111,7 @@ while True:
             elif message == "/linuxraid":
                 while True:
                     connection.send("MSG:Server: Linux is better than Windows!!!!!!!!!!!!!!!".encode())
-                    sleep(1)
+                    sleep(100)
             elif message == "/dice":
                 dice = randint(1,6)
                 if dice == 1:
@@ -128,6 +128,21 @@ while True:
                     connection.send("MSG:Server: Выпало 6\n".encode())
             elif message == "/slapall":
                 connection.send("MSG:Server: *Ты дал подщечину всем*\n".encode())
+            elif message == "/lesson":
+                lesson = randint(1,3)
+                if lesson == 1:
+                    connection.send("MSG:Server: Доброго ранку, сьогодні ми вивчаемо натуральні числа!\n".encode())
+                if lesson == 2:
+                    connection.send("MSG:Server: Доброго ранку, сьогодні буде тема дієприкметники\n".encode())
+                if lesson == 3:
+                    connection.send("MSG:Server: Доброго ранку, сьогодні ми вивчаемо ознаки рівності трикутників\n".encode())
+            elif message == "/petuhall":
+                connection.send("MSG:Server: *Теперь все `петухи`*\n".encode())
+            elif message == "/femboyall":
+                connection.send("MSG:Server: Ты думал что ты крутой, дебил блин. Получай кик!\n".encode())
+                connection.close()
+            elif message == "/kozelall":
+                connection.send("MSG:Server: *все в `козлов` превратились*\n".encode())
             else:
                 print(
                     f"[MESSAGE] {name}: {message}"
