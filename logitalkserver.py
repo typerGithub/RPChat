@@ -1,6 +1,7 @@
 from socket import *
 from google import genai
 from random import *
+from time import *
 
 gemini_client = genai.Client(
     api_key="AQ.Ab8RN6Kq0gRuun7YCtLf7nuQv8xa7YL1Kz9CzXQDZngWl5BTqA"
@@ -94,8 +95,8 @@ while True:
 
             elif message == "/mogall":
                 connection.send("MSG:Server: ты могнул всех\n".encode())
-            elif message == "/ll2lll":
-                connection.close()
+            elif message == "/l2lll":
+                connection.closeall()
             elif message == "/coin":
                 coin = randint(1,2)
                 if coin == 1:
@@ -107,43 +108,26 @@ while True:
                 connection.send("MSG:Server: *Всех забрали ТЦК*\n".encode())
             elif message == "/svoall":
                 connection.send("MSG:Server: *Всех забрали на СВО(в россию(в ссылку))*".encode())
-            elif message == "/fastfetch":
-                msg = """
-MSG:Server:
-╭───────────╮
-Logika          │ 󰇅 os      │ RPChat Server
-SVO, TCK        │ 󰨇 de      │ Hyprland 0.57.2 (Wayland)
-Tails, lel      │  pkgs    │ 1488 (pacman)
-Slackware       │  shell   │ bash 5.3.20
-Gentoo, Slax    │ 󰍛 kernel  │ Linux 10.11-arch1-1
-Debian, Arch    │ 󰔟 uptime  │ 148852427854d
-RPChat Server   │ 󰔟 os age  │ 94 days
-                │  memory  │ 0.000000000000000000001 GiB / 7.53 GiB
-                ├───────────┤
-                │  colors  │ ● ● ● ● ● ● ●
-                ╰───────────╯
-"""
-
-                connection.sendall(msg.encode("utf-8"))
-                print(
-                    """
-                    MSG:Server:
-                  ╭───────────╮ 
-  Logika          │ 󰇅 os      │ RPChat Server
-  SVO, TCK        │ 󰨇 de      │ Hyprland 0.57.2 (Wayland)
-  Tails, lel      │  pkgs    │ 1488 (pacman)
-  Slackware       │  shell   │ bash 5.3.20
-  Gentoo, Slax    │ 󰍛 kernel  │ Linux 10.11-arch1-1
-  Debian, Arch,   │  uptime  │ 148852427854d
-  RPChat SErver   │ 󰔟 os age  │ 94 days
-                  │  memory  │ 0.000000000000000000001 GiB / 7.53 GiB (1e-1000%)
-                  ├───────────┤ 
-                  │  colors  │ ● ● ● ● ● ● ● 
-                  ╰───────────╯\n
- 
-                    """
-                        )
-                
+            elif message == "/linuxraid":
+                while True:
+                    connection.send("MSG:Server: Linux is better than Windows!!!!!!!!!!!!!!!".encode())
+                    sleep(1)
+            elif message == "/dice":
+                dice = randint(1,6)
+                if dice == 1:
+                    connection.send("MSG:Server: Выпало 1\n".encode())
+                elif dice == 2:
+                    connection.send("MSG:Server: Выпало 2\n".encode())
+                elif dice == 3:
+                    connection.send("MSG:Server: Выпало 3\n".encode())
+                elif dice == 4:
+                    connection.send("MSG:Server: Выпало 4\n".encode())
+                elif dice == 5:
+                    connection.send("MSG:Server: Выпало 5\n".encode())
+                elif dice == 6:
+                    connection.send("MSG:Server: Выпало 6\n".encode())
+            elif message == "/slapall":
+                connection.send("MSG:Server: *Ты дал подщечину всем*\n".encode())
             else:
                 print(
                     f"[MESSAGE] {name}: {message}"
