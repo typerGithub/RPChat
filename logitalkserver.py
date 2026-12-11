@@ -106,8 +106,6 @@ while True:
 
             elif message == "/tckall":
                 connection.send("MSG:Server: *Всех забрали ТЦК*\n".encode())
-            elif message == "/svoall":
-                connection.send("MSG:Server: *Всех забрали на СВО(в россию(в ссылку))*".encode())
             elif message == "/linuxraid":
                 while True:
                     connection.send("MSG:Server: Linux is better than Windows!!!!!!!!!!!!!!!".encode())
@@ -143,6 +141,17 @@ while True:
                 connection.close()
             elif message == "/kozelall":
                 connection.send("MSG:Server: *все в `козлов` превратились*\n".encode())
+            elif message == "/help":
+                connection.send("MSG:Server: /dice - кубик игральный")
+                connection.send("MSG:Server: /coin - монетка")
+                connection.send("MSG:Server: /lesson - выдает случайный урок")
+                connection.send("MSG:Server: /slapall - даеш подщечину всем")
+                connection.send("MSG:Server: /mogall - могаеш всех")
+                connection.send("MSG:Server: /pethuall - все теперь `петухи`")
+                connection.send("MSG:Server: /femboyall - по названию понятно и так")
+                connection.send("MSG:Server: /kozelall - все теперь `козлы`")
+                connection.send("MSG:Server: /tckall - здать всех в ТЦК")
+                connection.send("MSG:Server: /linuxraid - рейд(не на твиче) линуксоидов")
             else:
                 print(
                     f"[MESSAGE] {name}: {message}"
