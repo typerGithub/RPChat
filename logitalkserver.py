@@ -148,7 +148,6 @@ while True:
                 connection.send("MSG:Server: /slapall - даеш подщечину всем")
                 connection.send("MSG:Server: /mogall - могаеш всех")
                 connection.send("MSG:Server: /pethuall - все теперь `петухи`")
-                connection.send("MSG:Server: /femboyall - по названию понятно и так")
                 connection.send("MSG:Server: /kozelall - все теперь `козлы`")
                 connection.send("MSG:Server: /tckall - здать всех в ТЦК")
                 connection.send("MSG:Server: /linuxraid - рейд(не на твиче) линуксоидов")
